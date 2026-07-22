@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Henry Gutierrez – Dentista em Atibaia</title>
+<meta name="description" content="Dr. Henry Gutierrez, cirurgião-dentista em Atibaia-SP. Consultas, prevenção, restaurações, extrações e próteses. Agende sua consulta pelo WhatsApp.">
+<meta property="og:title" content="Dr. Henry Gutierrez – Dentista em Atibaia">
+<meta property="og:description" content="Consultas, prevenção, restaurações, extrações e próteses dentárias em Atibaia-SP.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Dr. Henry Gutierrez",
+  "image": "",
+  "identifier": "CRO SP 43671",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Dr Zeferino Alves do Amaral, 185 - 2º andar",
+    "addressLocality": "Atibaia",
+    "addressRegion": "SP",
+    "postalCode": "12940-410",
+    "addressCountry": "BR"
+  },
+  "telephone": "+5511913665747",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "14:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "08:00", "closes": "12:00" }
+  ],
+  "medicalSpecialty": "Odontologia Geral"
+}
+</script>
+
+<style>
+  :root{
+    --bg: #F4F8FB;
+    --bg-alt: #E8F1F7;
+    --ink: #123A5C;
+    --ink-soft: #4E6C84;
+    --accent: #1D7A9C;
+    --accent-dark: #145E7A;
+    --line: #CFE1EC;
+  }
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+  }
+  h1,h2,h3,.serif{font-family:'Playfair Display',serif;}
+  .section{padding:96px 0;}
+  @media (max-width:768px){.section{padding:64px 0;}}
+  .container{max-width:1152px;margin:0 auto;padding:0 24px;}
+  @media (min-width:1024px){.container{padding:0 48px;}}
+
+  .btn-primary{
+    background:var(--accent);
+    color:#fff;
+    border-radius:10px;
+    padding:14px 28px;
+    font-weight:600;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    box-shadow:0 1px 2px rgba(28,25,15,0.08);
+  }
+  .btn-primary:hover{background:var(--accent-dark); transform:scale(1.02); box-shadow:0 8px 20px rgba(124,95,44,0.25);}
+
+  .btn-ghost{
+    color:var(--ink);
+    font-weight:600;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:2px;
+    transition:border-color .15s ease, color .15s ease;
+  }
+  .btn-ghost:hover{border-color:var(--accent); color:var(--accent-dark);}
+
+  .card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:32px 28px;
+  }
+
+  .placeholder{
+    background:repeating-linear-gradient(135deg, var(--bg-alt), var(--bg-alt) 10px, #D9E9F2 10px, #D9E9F2 20px);
+    border:1px dashed #9BC2D6;
+    color:var(--ink-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-size:.8rem;
+    padding:20px;
+    border-radius:14px;
+  }
+
+  .fade-in{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease;}
+  .fade-in.visible{opacity:1; transform:translateY(0);}
+
+  .badge-icon{
+    width:48px;height:48px;border-radius:9999px;
+    background:var(--bg-alt);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--accent-dark);
+    flex-shrink:0;
+  }
+
+  details summary{cursor:pointer; list-style:none;}
+  details summary::-webkit-details-marker{display:none;}
+  details[open] .chev{transform:rotate(180deg);}
+  .chev{transition:transform .2s ease;}
+
+  .whatsapp-pulse{
+    animation:pulse 2.4s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.35);}
+    70%{box-shadow:0 0 0 12px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[var(--bg)]/95 backdrop-blur border-b" style="border-color:var(--line);">
+  <div class="container flex items-center justify-between h-20">
+    <a href="#" class="serif text-xl font-semibold" style="color:var(--ink);">Dr. Henry Gutierrez</a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium" style="color:var(--ink-soft);">
+      <a href="#servicos" class="hover:text-[var(--accent-dark)]">Serviços</a>
+      <a href="#sobre" class="hover:text-[var(--accent-dark)]">Sobre</a>
+      <a href="#faq" class="hover:text-[var(--accent-dark)]">Dúvidas</a>
+      <a href="#contato" class="hover:text-[var(--accent-dark)]">Contato</a>
+    </nav>
+    <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn-primary hidden md:inline-flex text-sm" aria-label="Agendar no WhatsApp">
+      Agendar no WhatsApp
+    </a>
+    <button id="menuBtn" class="md:hidden" aria-label="Abrir menu" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t bg-[var(--bg)]" style="border-color:var(--line);">
+    <div class="container py-4 flex flex-col gap-4 text-sm font-medium" style="color:var(--ink-soft);">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+      <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn-primary justify-center">Agendar no WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="pt-40 pb-24 md:pt-48 md:pb-32" style="background:var(--bg);">
+  <div class="container grid md:grid-cols-2 gap-12 items-center">
+    <div class="fade-in">
+      <p class="text-sm font-semibold tracking-wide uppercase mb-4" style="color:var(--accent-dark);">Cirurgião-Dentista · CRO SP 43671</p>
+      <h1 class="text-4xl md:text-5xl leading-tight mb-5" style="color:var(--ink);">Cuidado odontológico completo, do jeito que você merece</h1>
+      <p class="text-lg mb-8" style="color:var(--ink-soft);">Atendimento próximo, diagnóstico cuidadoso e tratamento explicado em cada etapa.</p>
+      <div class="flex flex-wrap items-center gap-6">
+        <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn-primary whatsapp-pulse" style="background:#25D366;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.5 3.5A11.8 11.8 0 0012 0 11.9 11.9 0 000 12a11.8 11.8 0 001.6 6L0 24l6.3-1.6A11.9 11.9 0 0012 24a11.9 11.9 0 0012-12 11.8 11.8 0 00-3.5-8.5zM12 21.8a9.7 9.7 0 01-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1121.8 12 9.8 9.8 0 0112 21.8zm5.4-7.3c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1a8 8 0 01-2.4-1.5 9 9 0 01-1.6-2c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5a.6.6 0 000-.5c-.1-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 00-.8.4A3.4 3.4 0 004 9.3a6 6 0 001.2 3.1 12.7 12.7 0 004.9 4.3c.7.3 1.2.5 1.6.6a3.9 3.9 0 001.8.1 3 3 0 002-1.4c.2-.4.2-.8.1-1 0-.1-.2-.2-.5-.3z"/></svg>
+          Agendar consulta
+        </a>
+        <a href="#servicos" class="btn-ghost">Ver serviços <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="placeholder fade-in" style="min-height:340px;" role="img" aria-label="Foto profissional do Dr. Henry Gutierrez em ambiente clínico">
+      <span>[IMAGEM: foto profissional do Dr. Henry Gutierrez, jaleco, consultório ao fundo, expressão acolhedora e segura]</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="section" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="text-center max-w-2xl mx-auto mb-14 fade-in">
+      <p class="text-sm font-semibold tracking-wide uppercase mb-3" style="color:var(--accent-dark);">Serviços</p>
+      <h2 class="text-3xl md:text-4xl" style="color:var(--ink);">O que fazemos por você</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- SERVIÇO 1 -->
+      <div class="card fade-in">
+        <div class="badge-icon mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <!-- INFERIDO: revisar com cliente -->
+        <h3 class="text-lg font-semibold mb-2" style="color:var(--ink);">Consulta e Diagnóstico</h3>
+        <p class="text-sm mb-4" style="color:var(--ink-soft);">Avaliação completa da sua saúde bucal, com explicação clara sobre o melhor tratamento para o seu caso.</p>
+        <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Tenho%20interesse%20em%20uma%20Consulta%20e%20Diagn%C3%B3stico." target="_blank" rel="noopener" class="btn-ghost text-sm">Perguntar sobre isso →</a>
+      </div>
+
+      <!-- SERVIÇO 2 -->
+      <div class="card fade-in">
+        <div class="badge-icon mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M4 12a4 4 0 014-4h8a4 4 0 014 4M4 12a4 4 0 004 4h8a4 4 0 004-4"/></svg>
+        </div>
+        <!-- INFERIDO: revisar com cliente -->
+        <h3 class="text-lg font-semibold mb-2" style="color:var(--ink);">Limpeza e Prevenção</h3>
+        <p class="text-sm mb-4" style="color:var(--ink-soft);">Limpeza profissional e orientação de cuidados diários para manter a saúde bucal em dia.</p>
+        <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Limpeza%20e%20Preven%C3%A7%C3%A3o." target="_blank" rel="noopener" class="btn-ghost text-sm">Perguntar sobre isso →</a>
+      </div>
+
+      <!-- SERVIÇO 3 -->
+      <div class="card fade-in">
+        <div class="badge-icon mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0l-3-3m3 3l3-3M6 21h12"/></svg>
+        </div>
+        <!-- INFERIDO: revisar com cliente -->
+        <h3 class="text-lg font-semibold mb-2" style="color:var(--ink);">Restaurações</h3>
+        <p class="text-sm mb-4" style="color:var(--ink-soft);">Tratamento de cáries e reparo de dentes danificados, devolvendo função e naturalidade ao sorriso.</p>
+        <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Restaura%C3%A7%C3%B5es." target="_blank" rel="noopener" class="btn-ghost text-sm">Perguntar sobre isso →</a>
+      </div>
+
+      <!-- SERVIÇO 4 -->
+      <div class="card fade-in">
+        <div class="badge-icon mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+        </div>
+        <!-- INFERIDO: revisar com cliente -->
+        <h3 class="text-lg font-semibold mb-2" style="color:var(--ink);">Extrações</h3>
+        <p class="text-sm mb-4" style="color:var(--ink-soft);">Extração de dentes, incluindo casos mais delicados, com técnica que prioriza conforto e recuperação tranquila.</p>
+        <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Extra%C3%A7%C3%B5es." target="_blank" rel="noopener" class="btn-ghost text-sm">Perguntar sobre isso →</a>
+      </div>
+
+      <!-- SERVIÇO 5 -->
+      <div class="card fade-in">
+        <div class="badge-icon mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20c2-8 5-14 8-14s6 6 8 14"/></svg>
+        </div>
+        <!-- INFERIDO: revisar com cliente -->
+        <h3 class="text-lg font-semibold mb-2" style="color:var(--ink);">Clareamento Dental</h3>
+        <p class="text-sm mb-4" style="color:var(--ink-soft);">Clareamento supervisionado, com acompanhamento profissional em cada etapa do processo.</p>
+        <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Clareamento%20Dental." target="_blank" rel="noopener" class="btn-ghost text-sm">Perguntar sobre isso →</a>
+      </div>
+
+      <!-- SERVIÇO 6 -->
+      <div class="card fade-in">
+        <div class="badge-icon mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 21v-6a6 6 0 0112 0v6M4 21h16"/></svg>
+        </div>
+        <!-- INFERIDO: revisar com cliente -->
+        <h3 class="text-lg font-semibold mb-2" style="color:var(--ink);">Próteses e Implantes</h3>
+        <p class="text-sm mb-4" style="color:var(--ink-soft);">Reposição de dentes perdidos com planejamento individual, buscando função e estética naturais.</p>
+        <a href="https://wa.me/5511913665747?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Pr%C3%B3teses%20e%20Implantes." target="_blank" rel="noopener" class="btn-ghost text-sm">Perguntar sobre isso →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="section">
+  <div class="container grid md:grid-cols-2 gap-14 items-center">
+    <div class="placeholder fade-in order-2 md:order-1" style="min-height:320px;" role="img" aria-label="Foto do consultório do Dr. Henry Gutierrez">
+      <span>[IMAGEM: foto do consultório, sala de atendimento ou fachada do prédio na Rua Dr Zeferino Alves do Amaral, 185]</span>
+    </div>
+    <div class="fade-in order-1 md:order-2">
+      <p class="text-sm font-semibold tracking-wide uppercase mb-3" style="color:var(--accent-dark);">Quem cuida do seu sorriso</p>
+      <h2 class="text-3xl md:text-4xl mb-5" style="color:var(--ink);">Por que pacientes confiam no Dr. Henry Gutierrez</h2>
+      <!-- INFERIDO: revisar com cliente -->
+      <p class="mb-4" style="color:var(--ink-soft);">Cada paciente é único — por isso a consulta é feita com calma, com espaço para tirar dúvidas antes de qualquer decisão.</p>
+      <!-- INFERIDO: revisar com cliente -->
+      <p class="mb-8" style="color:var(--ink-soft);">O tratamento é pensado para o seu caso, considerando seu histórico e sua rotina, para que a indicação faça sentido pra você.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="flex items-center gap-3 text-sm font-medium" style="color:var(--ink);">
+          <span class="badge-icon" style="width:36px;height:36px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></span>
+          Registro CRO SP 43671
+        </div>
+        <div class="flex items-center gap-3 text-sm font-medium" style="color:var(--ink);">
+          <span class="badge-icon" style="width:36px;height:36px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <!-- INFERIDO: revisar com cliente -->
+          Avaliação individual
+        </div>
+        <div class="flex items-center gap-3 text-sm font-medium" style="color:var(--ink);">
+          <span class="badge-icon" style="width:36px;height:36px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <!-- INFERIDO: revisar com cliente -->
+          Acompanhamento próximo
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section" style="background:var(--bg-alt);">
+  <div class="container max-w-3xl">
+    <div class="text-center mb-12 fade-in">
+      <p class="text-sm font-semibold tracking-wide uppercase mb-3" style="color:var(--accent-dark);">Dúvidas frequentes</p>
+      <h2 class="text-3xl md:text-4xl" style="color:var(--ink);">Perguntas antes de agendar</h2>
+    </div>
+    <div class="space-y-4 fade-in">
+
+      <details class="card">
+        <summary class="flex items-center justify-between font-semibold" style="color:var(--ink);">
+          Preciso de indicação de outro dentista para ser atendido?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm" style="color:var(--ink-soft);">Não é obrigatório. Você pode entrar em contato diretamente pelo WhatsApp para marcar uma consulta inicial.</p>
+      </details>
+
+      <details class="card">
+        <summary class="flex items-center justify-between font-semibold" style="color:var(--ink);">
+          O atendimento é particular ou aceita convênio?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <!-- INFERIDO: revisar com cliente — confirmar convênios aceitos, se houver -->
+        <p class="mt-3 text-sm" style="color:var(--ink-soft);">Consulte diretamente pelo WhatsApp as formas de atendimento disponíveis para o seu caso.</p>
+      </details>
+
+      <details class="card">
+        <summary class="flex items-center justify-between font-semibold" style="color:var(--ink);">
+          Extrair um dente dói? Quanto tempo de recuperação?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm" style="color:var(--ink-soft);">O procedimento é feito com anestesia local e a recuperação varia de caso a caso. Na consulta, o Dr. Henry explica o que esperar do seu.</p>
+      </details>
+
+      <details class="card">
+        <summary class="flex items-center justify-between font-semibold" style="color:var(--ink);">
+          Como funciona a primeira consulta?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm" style="color:var(--ink-soft);">É uma conversa e exame inicial para entender seu caso e, se necessário, solicitar exames de imagem antes de indicar um tratamento.</p>
+      </details>
+
+      <details class="card">
+        <summary class="flex items-center justify-between font-semibold" style="color:var(--ink);">
+          Quais as formas de pagamento?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <!-- INFERIDO: revisar com cliente -->
+        <p class="mt-3 text-sm" style="color:var(--ink-soft);">As condições são combinadas diretamente com o consultório, de acordo com o procedimento indicado.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="section" style="background:var(--ink);">
+  <div class="container text-center fade-in">
+    <h2 class="text-3xl md:text-4xl mb-4 text-white">Vamos conversar sobre o seu caso?</h2>
+    <p class="mb-9" style="color:#C9D2DA;">Fale diretamente pelo WhatsApp e agende sua consulta.</p>
+    <a href="https://wa.me/5511913665747?text=Ol%C3%A1%2C%20vamos%20conversar%3F" target="_blank" rel="noopener" class="btn-primary whatsapp-pulse text-base" style="background:#25D366;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M20.5 3.5A11.8 11.8 0 0012 0 11.9 11.9 0 000 12a11.8 11.8 0 001.6 6L0 24l6.3-1.6A11.9 11.9 0 0012 24a11.9 11.9 0 0012-12 11.8 11.8 0 00-3.5-8.5zM12 21.8a9.7 9.7 0 01-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1121.8 12 9.8 9.8 0 0112 21.8z"/></svg>
+      Falar no WhatsApp
+    </a>
+
+    <div class="grid sm:grid-cols-3 gap-8 mt-16 text-left max-w-4xl mx-auto text-sm" style="color:#C9D2DA;">
+      <div>
+        <p class="font-semibold text-white mb-2">Endereço</p>
+        <p>Rua Dr Zeferino Alves do Amaral, 185 - 2º andar<br>Centro, Atibaia - SP<br>12940-410</p>
+      </div>
+      <div>
+        <p class="font-semibold text-white mb-2">Horário</p>
+        <p>Seg–Sex: 08h–12h / 14h–18h<br>Sáb: 08h–12h</p>
+      </div>
+      <div>
+        <p class="font-semibold text-white mb-2">Localização</p>
+        <div class="rounded-2xl overflow-hidden" style="border:1px solid rgba(255,255,255,0.2);">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3669.516058359912!2d-46.55148742468344!3d-23.114804979109174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cec1a09aa0c0d9%3A0xc4a7e335f8a945a4!2sOdontol%C3%B3gica%20-%20Dr%20Henry%20Gutierrez!5e0!3m2!1spt-BR!2sbr!4v1784755868010!5m2!1spt-BR!2sbr" width="100%" height="180" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Localização do consultório do Dr. Henry Gutierrez"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-12" style="background:#141F29;">
+  <div class="container grid sm:grid-cols-3 gap-8 text-sm" style="color:#8FA0AE;">
+    <div>
+      <p class="serif text-lg text-white mb-2">Dr. Henry Gutierrez</p>
+      <!-- INFERIDO: revisar com cliente -->
+      <p>Cirurgião-dentista em Atibaia-SP.</p>
+    </div>
+    <div>
+      <p class="font-semibold text-white mb-2">Navegação</p>
+      <ul class="space-y-1">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-semibold text-white mb-2">Contato</p>
+      <p>Rua Dr Zeferino Alves do Amaral, 185<br>Atibaia - SP</p>
+      <!-- TROCAR ESTE NÚMERO ANTES DE ENVIAR SE NECESSÁRIO -->
+      <p class="mt-1">WhatsApp: (11) 91366-5747</p>
+    </div>
+  </div>
+  <div class="container mt-8 pt-6 border-t text-xs flex flex-col sm:flex-row justify-between gap-2" style="border-color:rgba(255,255,255,0.08); color:#6B7C89;">
+    <span>© <span id="year"></span> Dr. Henry Gutierrez. Todos os direitos reservados.</span>
+    <span>CRO SP 43671</span>
+  </div>
+</footer>
+
+<script>
+  // Menu mobile
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    const isHidden = mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+  });
+
+  // Ano dinâmico
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Fade-in ao scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
